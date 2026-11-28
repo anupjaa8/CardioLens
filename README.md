@@ -9,6 +9,22 @@ predicts labels for uploaded CSV datasets.
 > advice, a diagnosis, or an individual clinical risk assessment. Do not use
 > this project to make healthcare decisions.
 
+## Project Screenshots
+
+### Dashboard
+![CardioLens Dashboard](dashboard.png)
+
+### Dataset
+![CardioLens Dataset](dataset.png)
+
+### Upload Data
+![Data](Upload_data.png)
+
+### Predictions
+![Predictions](Predictions.png)
+
+
+
 ## Run on Windows
 
 From this project folder, run:
